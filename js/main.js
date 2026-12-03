@@ -54,10 +54,24 @@ $(function () {
   }
 
   /* ==========================================================================
-     CONTACT FORM (front-end only)
+     CONTACT FORM (opens a pre-filled email via mailto:)
      ========================================================================== */
   $("#contactForm").on("submit", function (e) {
     e.preventDefault();
+    var f = this.elements;
+    var body = [
+      "Name: " + f.name.value,
+      "Company: " + (f.company.value || "-"),
+      "Email: " + f.email.value,
+      "Phone: " + (f.phone.value || "-"),
+      "What they need: " + (f.need.value || "-"),
+      "",
+      f.message.value
+    ].join("\n");
+    var mailto = "mailto:info@techmodx.com"
+      + "?subject=" + encodeURIComponent("Website inquiry from " + f.name.value)
+      + "&body=" + encodeURIComponent(body);
+    window.location.href = mailto;
     $("#formNote").addClass("is-visible");
     this.reset();
   });
