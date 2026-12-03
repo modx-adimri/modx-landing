@@ -172,7 +172,7 @@ header.site-header nav{max-width:1060px;margin:0 auto;padding:8px 8px 8px 16px;d
   background:linear-gradient(135deg,var(--mint),var(--panel));
   display:flex;align-items:center;justify-content:center}
 .work-thumb-label{font-family:"Google Sans Code",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--green-ink);opacity:.55}
-.work-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.work-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .bento-card .title{font-size:18px;font-weight:600;letter-spacing:-.01em}
 .bento-card .desc{font-size:13px;color:var(--fg2);line-height:1.6}
 .bento-stat .num{font-size:40px;font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--green-ink)}
